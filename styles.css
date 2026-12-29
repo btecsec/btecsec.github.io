@@ -408,6 +408,43 @@ code { font-size: 0.9em; }
   .book-cover img { max-width: 260px; }
 }
 
+/* Author */
+.author {
+  background: var(--paper-2);
+  border-top: 1px solid var(--rule);
+  padding: clamp(64px, 8vw, 104px) 0;
+}
+.author-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: start;
+}
+.author h2 {
+  font-size: clamp(1.75rem, 3vw, 2.375rem);
+  max-width: 16ch;
+}
+.author-facts { margin-top: 32px; }
+.author-prose p:first-child {
+  font-size: clamp(1.25rem, 1.8vw, 1.4375rem);
+  line-height: 1.5;
+}
+.author-link { margin-top: 1.5em; }
+.author-link a {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.author-link a:hover { text-decoration-thickness: 2.5px; }
+
+@media (max-width: 860px) {
+  .author-inner { grid-template-columns: 1fr; }
+}
+
 /* Code */
 .code {
   background: var(--night);
