@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>btecsec · Livres sur l'intelligence artificielle</title>
+  <meta name="description" content="Manuels pratiques en français pour construire de l'IA qui tourne en production : entraîner un modèle, le déployer avec le MLOps, développer des agents IA. Code complet sur GitHub.">
+  <meta name="author" content="btecsec">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="btecsec · Livres sur l'intelligence artificielle">
+  <meta property="og:description" content="Trois manuels pratiques en français, un projet complet par livre, le code sur GitHub.">
+  <meta property="og:image" content="assets/covers/sous-le-capot.jpg">
+  <meta name="theme-color" content="#16202E">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Book",
+        "name": "Sous le capot de l'intelligence artificielle",
+        "alternativeHeadline": "Développer un modèle d'IA de bout en bout : préparation, entraînement, validation et déploiement",
+        "author": {"@type": "Person", "name": "btecsec"},
+        "inLanguage": "fr",
+        "image": "assets/covers/sous-le-capot.jpg",
+        "workExample": [
+          {"@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "979-8171165710", "numberOfPages": 446, "datePublished": "2026-09-01", "url": "https://www.amazon.fr/dp/B0HHFFW39S"},
+          {"@type": "Book", "bookFormat": "https://schema.org/EBook", "datePublished": "2026-08-28", "url": "https://www.amazon.fr/dp/B0GX2VYFGN"}
+        ]
+      },
+      {
+        "@type": "Book",
+        "name": "MLOps, Mode d'Emploi",
+        "alternativeHeadline": "Le guide complet pour déployer, automatiser et superviser vos modèles de Machine Learning avec Docker, Kubernetes, MLflow, CI/CD et le Cloud",
+        "author": {"@type": "Person", "name": "btecsec"},
+        "inLanguage": "fr",
+        "image": "assets/covers/mlops.jpg",
+        "workExample": [
+          {"@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "979-8176549218", "numberOfPages": 309, "datePublished": "2026-09-23", "url": "https://www.amazon.fr/dp/B0HKSX43P7"},
+          {"@type": "Book", "bookFormat": "https://schema.org/EBook", "datePublished": "2026-09-23", "url": "https://www.amazon.fr/dp/B0HKSWQDJD"}
+        ]
+      },
+      {
+        "@type": "Book",
+        "name": "Agents IA : théorie et pratique",
+        "alternativeHeadline": "Développer son propre assistant IA de voyage",
+        "author": {"@type": "Person", "name": "btecsec"},
+        "inLanguage": "fr",
+        "image": "assets/covers/agents-ia.jpg",
+        "workExample": [
+          {"@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "979-8142341327", "numberOfPages": 274, "datePublished": "2026-11-13", "url": "https://www.amazon.fr/dp/B0HRM4D8Z2"},
+          {"@type": "Book", "bookFormat": "https://schema.org/EBook", "datePublished": "2026-11-13", "url": "https://www.amazon.fr/dp/B0HRL6X6R4"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#livres">Aller aux livres</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="btecsec, accueil">btecsec</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="#parcours">Par où commencer</a></li>
+          <li><a href="#livres">Les livres</a></li>
+          <li><a href="#code">Le code</a></li>
+          <li><a class="nav-amazon" href="https://www.amazon.fr/stores/author/B0HL2H18HB/allbooks" rel="noopener" target="_blank">Page auteur Amazon</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <h1>L'intelligence artificielle, du notebook à la&nbsp;production.</h1>
+          <p class="lede">Des manuels pratiques en français. Chaque livre suit un seul projet du premier au dernier chapitre, et tout le code est en ligne, testé, prêt à être cloné.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#livres">Voir les trois livres</a>
+            <a class="btn btn-quiet" href="https://www.amazon.fr/stores/author/B0HL2H18HB/allbooks" rel="noopener" target="_blank">Tous les titres sur Amazon</a>
+          </div>
+          <p class="formats">Disponibles en broché et en Kindle.</p>
+        </div>
+
+        <div class="fan" aria-hidden="true">
+          <img class="fan-book fan-1" src="assets/covers/sous-le-capot.jpg" width="848" height="1264" alt="">
+          <img class="fan-book fan-2" src="assets/covers/mlops.jpg" width="816" height="1311" alt="">
+          <img class="fan-book fan-3" src="assets/covers/agents-ia.jpg" width="1000" height="1500" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="path" id="parcours" aria-labelledby="parcours-titre">
+      <div class="wrap">
+        <h2 id="parcours-titre">Par où commencer</h2>
+        <p class="section-intro">Les trois livres se lisent séparément. Lus dans l'ordre, ils couvrent tout le chemin d'un projet d'IA.</p>
+        <ol class="steps">
+          <li class="step">
+            <p class="step-need">Vous voulez comprendre comment un modèle apprend, et en entraîner un vous-même.</p>
+            <a class="step-book" href="#sous-le-capot">Sous le capot de l'intelligence artificielle</a>
+          </li>
+          <li class="step">
+            <p class="step-need">Votre modèle marche dans un notebook. Il doit maintenant tenir en production.</p>
+            <a class="step-book" href="#mlops">MLOps, Mode d'Emploi</a>
+          </li>
+          <li class="step">
+            <p class="step-need">Vous voulez qu'une IA utilise des outils et accomplisse une tâche complète.</p>
+            <a class="step-book" href="#agents-ia">Agents IA : théorie et pratique</a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="books" id="livres" aria-label="Les livres">
+
+      <article class="book" id="sous-le-capot" aria-labelledby="t-capot">
+        <div class="wrap book-inner">
+          <figure class="book-cover">
+            <img src="assets/covers/sous-le-capot.jpg" width="848" height="1264" loading="lazy" alt="Couverture de Sous le capot de l'intelligence artificielle : une voiture au capot ouvert, un réseau de neurones à la place du moteur.">
+          </figure>
+          <div class="book-body">
+            <h2 class="book-title" id="t-capot">Sous le capot de l'intelligence artificielle</h2>
+            <p class="book-sub">Développer un modèle d'IA de bout en bout : préparation, entraînement, validation et déploiement</p>
+
+            <blockquote class="hook">
+              <p>« L'intelligence artificielle n'est plus une science-fiction, c'est un outil de production. »</p>
+            </blockquote>
+
+            <div class="prose">
+              <p>Le savoir sur les grands modèles de langage reste coupé en deux : des articles de recherche illisibles d'un côté, des tutoriels de dix minutes qui branchent une API sans expliquer la machine de l'autre. Ce livre comble l'espace entre les deux.</p>
+              <p>Pas besoin de maîtriser le calcul tensoriel. Il suffit de savoir coder un peu et de vouloir devenir opérationnel. Vous parcourez tout le cycle de vie d'un modèle :</p>
+              <ul class="topics">
+                <li>installation et préparation de l'environnement</li>
+                <li>fonctionnement des réseaux de neurones</li>
+                <li>développement et entraînement</li>
+                <li>déploiement avec Docker et FastAPI</li>
+                <li>fine-tuning et RAG</li>
+              </ul>
+              <p>Chaque chapitre se termine par un quiz et des exercices. Les corrigés sont sur GitHub.</p>
+            </div>
+
+            <dl class="facts">
+              <div><dt>Broché</dt><dd>446 pages, 1<sup>er</sup> septembre 2026</dd></div>
+              <div><dt>Kindle</dt><dd>28 août 2026</dd></div>
+              <div><dt>ISBN</dt><dd>979-8171165710</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/btecsec/iasouslecapot" rel="noopener" target="_blank">github.com/btecsec/iasouslecapot</a></dd></div>
+            </dl>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.amazon.fr/dp/B0HHFFW39S" rel="noopener" target="_blank">Acheter le broché</a>
+              <a class="btn btn-quiet" href="https://www.amazon.fr/dp/B0GX2VYFGN" rel="noopener" target="_blank">Lire sur Kindle</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" id="mlops" aria-labelledby="t-mlops">
+        <div class="wrap book-inner">
+          <figure class="book-cover">
+            <img src="assets/covers/mlops.jpg" width="816" height="1311" loading="lazy" alt="Couverture de MLOps, Mode d'Emploi : une boucle infinie reliant données, modèle, déploiement et monitoring.">
+          </figure>
+          <div class="book-body">
+            <h2 class="book-title" id="t-mlops">MLOps, Mode d'Emploi</h2>
+            <p class="book-sub">Le guide complet pour déployer, automatiser et superviser vos modèles de Machine Learning avec Docker, Kubernetes, MLflow, CI/CD et le Cloud</p>
+
+            <blockquote class="hook">
+              <p>« Un modèle qui vit dans un notebook ne rapporte rien à personne. »</p>
+            </blockquote>
+
+            <div class="prose">
+              <p>La plupart des formations s'arrêtent à la bonne métrique et à la cellule verte. C'est là que le vrai travail commence. Entre un fichier <code>.pkl</code> sur votre disque et un service qui encaisse le trafic, se surveille et se réentraîne seul, il y a un métier entier.</p>
+              <p>Un seul projet traverse le livre : prédire quels clients d'un opérateur télécom vont résilier, sur un jeu de données public de 7 043 clients réels. Chaque chapitre ajoute une brique et le projet ne cesse jamais de fonctionner : API, conteneurs, suivi des expériences, versioning des données, CI/CD, orchestration, Kubernetes, Terraform, cloud, monitoring.</p>
+              <p>Une page de théorie par chapitre, jamais plus, puis du code commenté, un TP pas à pas, le piège classique de la mise en production et un QCM de dix questions.</p>
+              <p class="for-whom"><strong>Pour qui :</strong> le développeur en reconversion, le data scientist qui attend qu'on déploie son travail, l'ingénieur logiciel qui découvre le ML. Prérequis : Python et Git.</p>
+            </div>
+
+            <dl class="facts">
+              <div><dt>Broché</dt><dd>309 pages, 23 septembre 2026</dd></div>
+              <div><dt>Kindle</dt><dd>23 septembre 2026</dd></div>
+              <div><dt>Contenu</dt><dd>17 chapitres en 7 parties</dd></div>
+              <div><dt>ISBN</dt><dd>979-8176549218</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/btecsec/mlops-mode-demploi" rel="noopener" target="_blank">github.com/btecsec/mlops-mode-demploi</a></dd></div>
+            </dl>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.amazon.fr/dp/B0HKSX43P7" rel="noopener" target="_blank">Acheter le broché</a>
+              <a class="btn btn-quiet" href="https://www.amazon.fr/dp/B0HKSWQDJD" rel="noopener" target="_blank">Lire sur Kindle</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" id="agents-ia" aria-labelledby="t-agents">
+        <div class="wrap book-inner">
+          <figure class="book-cover">
+            <img src="assets/covers/agents-ia.jpg" width="1000" height="1500" loading="lazy" alt="Couverture d'Agents IA : théorie et pratique : un robot devant un ordinateur portable et un panneau d'actions de voyage.">
+          </figure>
+          <div class="book-body">
+            <h2 class="book-title" id="t-agents">Agents IA : théorie et pratique</h2>
+            <p class="book-sub">Développer son propre assistant IA de voyage</p>
+
+            <blockquote class="hook">
+              <p>« 340 $. C'est ce qu'un agent IA m'a coûté en une nuit : une boucle sans garde-fou qui a tourné jusqu'au matin. Ce livre t'apprend à construire des agents qui ne font pas ça. »</p>
+            </blockquote>
+
+            <div class="prose">
+              <p>Vous construisez myTravel, une vraie application web (FastAPI, LangGraph) où sept agents travaillent ensemble. On lui écrit « Lisbonne à deux, du 3 au 7 février, départ de Paris » et il rend les formalités lues le jour même sur le site du ministère, les vrais prix des vols et des hôtels, trois séjours classés, la météo et les conseils de sécurité. Chaque fait a sa source.</p>
+              <p>Vous lancez l'application dès le chapitre 6, puis vous la reconstruisez pièce par pièce jusqu'au chapitre 20, où elle tourne en ligne sur Google Cloud Run.</p>
+              <ul class="topics">
+                <li>aucune donnée en dur : prix, visas, météo et taux de change sont lus en direct</li>
+                <li>aucune invention : sans source officielle, l'agent le dit</li>
+                <li>il demande votre accord avant toute action et ne voit jamais votre carte bancaire</li>
+                <li>tests à chaque push, traces de chaque agent, coût de chaque question mesuré</li>
+              </ul>
+              <p class="for-whom"><strong>Pour qui :</strong> vous écrivez du Python et vous voulez passer de la démo à un agent en production que vous savez expliquer. Aucune connaissance des agents n'est supposée.</p>
+            </div>
+
+            <dl class="facts">
+              <div><dt>Broché</dt><dd>274 pages, 13 novembre 2026</dd></div>
+              <div><dt>Kindle</dt><dd>13 novembre 2026</dd></div>
+              <div><dt>Contenu</dt><dd>20 chapitres</dd></div>
+              <div><dt>ISBN</dt><dd>979-8142341327</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/btecsec/agentia" rel="noopener" target="_blank">github.com/btecsec/agentia</a></dd></div>
+            </dl>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.amazon.fr/dp/B0HRM4D8Z2" rel="noopener" target="_blank">Acheter le broché</a>
+              <a class="btn btn-quiet" href="https://www.amazon.fr/dp/B0HRL6X6R4" rel="noopener" target="_blank">Lire sur Kindle</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="code" id="code" aria-labelledby="code-titre">
+      <div class="wrap code-inner">
+        <div>
+          <h2 id="code-titre">Le livre explique. Le dépôt vous fait pratiquer.</h2>
+          <p class="section-intro">Chaque livre a son dépôt GitHub public : un dossier par chapitre, les TP corrigés et le projet complet. Clonez-le, lancez-le, cassez-le.</p>
+        </div>
+        <ul class="repos">
+          <li>
+            <a href="https://github.com/btecsec/iasouslecapot" rel="noopener" target="_blank">
+              <span class="repo-name">btecsec/iasouslecapot</span>
+              <span class="repo-desc">Exercices corrigés et testés, de Python au MLOps, au fine-tuning et au RAG.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/btecsec/mlops-mode-demploi" rel="noopener" target="_blank">
+              <span class="repo-name">btecsec/mlops-mode-demploi</span>
+              <span class="repo-desc">Les 17 TP corrigés et le projet fil rouge : FastAPI, Docker, MLflow, DVC, Airflow, Kubernetes, Terraform.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/btecsec/agentia" rel="noopener" target="_blank">
+              <span class="repo-name">btecsec/agentia</span>
+              <span class="repo-desc">Le code source de myTravel, chapitre par chapitre.</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="wordmark">btecsec</p>
+      <ul class="footer-links">
+        <li><a href="https://www.amazon.fr/stores/author/B0HL2H18HB/allbooks" rel="noopener" target="_blank">Page auteur Amazon</a></li>
+        <li><a href="https://github.com/btecsec" rel="noopener" target="_blank">GitHub</a></li>
+      </ul>
+      <p class="fine">Prix et disponibilité à jour sur Amazon. © 2026 btecsec.</p>
+    </div>
+  </footer>
+</body>
+</html>
